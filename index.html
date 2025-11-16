@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>College Election Voting</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <img src="vote.jpg" alt="Logo" class="logo">
+  <h1>College Election Voting</h1>
+  <div class="container">
+    <form id="voteForm">
+      <h2>Choose Your Candidate for President:</h2>
+      <label ><input type="radio" name="president" value="Vithull" > Vithull </label><br>
+      <label><input type="radio" name="president" value="Vibin"> Vibin </label><br>
+      <label><input type="radio" name="president" value="Sanjay"> Sanjay </label><br>
+
+      <h2>Choose Your Candidate for Secretary:</h2>
+      <label><input type="radio" name="secretary" value="Sathish"> Sathish </label><br>
+      <label><input type="radio" name="secretary" value="Surya"> Surya </label><br>
+      <label><input type="radio" name="secretary" value="Sethukamal"> Sethukamal </label><br>
+
+      <button type="submit">Submit Vote</button>
+    </form>
+
+    <div id="results">
+      <h2>Live Results</h2>
+      <h3>President:</h3>
+      <ul>
+        <li>Vithull: <span id="vithullCount">0</span></li>
+        <li>Vibin: <span id="vibinCount">0</span></li>
+        <li>Sanjay: <span id="sanjayCount">0</span></li>
+      </ul>
+      <h3>Secretary:</h3>
+      <ul>
+        <li>Sathish: <span id="sathishCount">0</span></li>
+        <li>Surya: <span id="suryaCount">0</span></li>
+        <li>Sethukamal: <span id="sethukamalCount">0</span></li>
+      </ul>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

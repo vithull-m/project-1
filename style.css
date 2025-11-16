@@ -1,0 +1,43 @@
+body {
+  font-family: sans-serif;
+  background-color: #eef;
+  text-align: center;
+  padding: 20px;
+}
+.logo {
+  display: block;
+  margin: 0 auto 20px auto;
+  max-width: 450px;
+  height: auto;
+}
+
+.container {
+  background-color: white;
+  padding: 20px;
+  margin: auto;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+}
+
+form {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+#results {
+  text-align: left;
+  margin-top: 20px;
+}
